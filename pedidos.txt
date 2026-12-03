@@ -1,0 +1,5 @@
+Pedido: 1001
+Cliente: Ale Rojas
+Canal: TELEFONO
+Importe: 9000.0
+
